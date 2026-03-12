@@ -15,6 +15,3 @@ ENV/
 .ipynb_checkpoints/
 # VS Code settings
 .vscode/
-# macOS files
-
-        
